@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "callbot.mjs",
   "scripts": {
-    "start": "node callbot.mjs"
+    "start": "node init && node callbot.mjs"
   },
   "keywords": [],
   "author": "",
